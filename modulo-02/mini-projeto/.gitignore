@@ -1,0 +1,12 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+.terraform.lock.hcl
+
+# Arquivos gerados (opcional - você pode querer versioná-los)
+# config.json
+# config.yaml
+# config.properties
+# .env
+

@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+.terraform.lock.hcl
+
+# Arquivos gerados (opcional)
+# dev/
+# staging/
+# prod/
+# AMBIENTES.md
+
+# Secrets (NUNCA commitar)
+*.env
+*secret*
+*password*
+

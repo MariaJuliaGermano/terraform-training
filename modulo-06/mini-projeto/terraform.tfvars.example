@@ -1,0 +1,9 @@
+# Exemplo de arquivo terraform.tfvars
+# Copie este arquivo para terraform.tfvars e configure os valores
+
+app_name    = "minha-aplicacao"
+environment = "dev"
+app_version = "1.0.0"
+app_port    = 3000
+app_active  = true
+
